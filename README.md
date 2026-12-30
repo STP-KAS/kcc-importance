@@ -122,3 +122,12 @@ Kick this desk out if the note is noise.
 ## How to re-check
 
 `pins.json` holds the commits this text was written against. `scripts/check.ps1` re-reads those commits from GitHub and re-reads the master file. A mismatch exits non-zero. The script checks pins. It does not judge the propositions.
+
+---
+
+> **Standard disclaimer.** This GitHub, not the topic above.
+>
+> Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+>
+> Intern at https://sixpack.wtf/  
+> X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
