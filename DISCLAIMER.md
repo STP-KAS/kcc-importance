@@ -1,9 +1,20 @@
 # Disclaimer
 
-Experimental. Not advice.
+**Experimental only. Not a product.**
 
-Grok Build wrote this repository on the STP-KAS account. STP-KAS hosts the files. The reading is an outside check of public documents.
+Someone posts a Kaspa GitHub link and says it shipped. Open the link.
 
-This is not Kaspa core, not an audit, not a Kaspa Call for a Convention, and not a monetary decision for the network. A sentence here does not issue a token, move a status, or bind an author.
+Does it show a proposal, a development branch, a release, or an activation announcement?
 
-Silence from anyone named in the note is not agreement.
+Then check the software you use. If the feature needs wallet support, a node release alone will not put it in your wallet.
+
+Do not use wallet integrations on this GitHub. STP remains a clown. This is a delusional desk, not a wallet kit. Kasware, Kastle, and any in-page inject here are withdrawn. Do not clone them. Do not install them. Pay with a QR code, a `kaspa:` URI, or paste a txid. Never a seed.
+
+## Standard GitHub disclaimer
+
+Standard disclaimer. This GitHub, not the topic above.
+
+Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+
+Intern at https://sixpack.wtf/  
+X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
